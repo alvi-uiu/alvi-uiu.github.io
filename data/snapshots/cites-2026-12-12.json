@@ -1,0 +1,325 @@
+{
+ "pulled": "2026-12-12",
+ "works": {
+  "10.1007/s10462-025-11471-9": {
+   "id": "W7118468219",
+   "title": "From language to action: a review of large language models as autonomous agents and tool users",
+   "citing_works": 156,
+   "countries": {
+    "CN": 43,
+    "US": 29,
+    "AU": 9,
+    "GB": 9,
+    "IN": 9,
+    "SG": 9,
+    "DE": 7,
+    "HK": 6,
+    "CA": 5,
+    "ES": 5,
+    "IT": 5,
+    "CZ": 3,
+    "ID": 3,
+    "MA": 3,
+    "MY": 3,
+    "NL": 3,
+    "NO": 3,
+    "TR": 3,
+    "AT": 2,
+    "BD": 2,
+    "BE": 2,
+    "BR": 2,
+    "CH": 2,
+    "FI": 2,
+    "IQ": 2,
+    "JO": 2,
+    "JP": 2,
+    "KZ": 2,
+    "LV": 2,
+    "OM": 2,
+    "RU": 2,
+    "SO": 2,
+    "AE": 1,
+    "BG": 1,
+    "CL": 1,
+    "CO": 1,
+    "CU": 1,
+    "DO": 1,
+    "EC": 1,
+    "EG": 1,
+    "FR": 1,
+    "GR": 1,
+    "HR": 1,
+    "HU": 1,
+    "IR": 1,
+    "KE": 1,
+    "KR": 1,
+    "MO": 1,
+    "PL": 1,
+    "QA": 1,
+    "RS": 1,
+    "SA": 1,
+    "UG": 1,
+    "VN": 1
+   }
+  },
+  "10.1007/s11831-026-10743-z": {
+   "id": "W4416019593",
+   "title": "Generative Artificial Intelligence in Bioinformatics: A Systematic Review of Models, Applications, and Methodological Advances",
+   "citing_works": 7,
+   "countries": {
+    "US": 2,
+    "AU": 1,
+    "CN": 1,
+    "ET": 1,
+    "IQ": 1,
+    "IR": 1,
+    "KR": 1
+   }
+  },
+  "10.18653/v1/2026.mellm-1.6": {
+   "id": "W7166807118",
+   "title": "MultiHaluDet: Multilingual Hallucination Detection via LLM Hidden State Probing",
+   "citing_works": 10,
+   "countries": {
+    "IN": 2,
+    "BD": 1,
+    "FR": 1,
+    "SG": 1
+   }
+  },
+  "10.1016/j.compag.2026.112487": {
+   "id": "W7151240089",
+   "title": "A physics-informed, behavior-aware digital twin for robust multimodal forecasting of core body temperature in precision livestock farming",
+   "citing_works": 0,
+   "countries": {}
+  },
+  "W7225243188": {
+   "id": "W7225243188",
+   "title": "Entropy-Gated Dynamic Rectification for Object Hallucination in Large Vision-Language Models",
+   "citing_works": 0,
+   "countries": {}
+  }
+ },
+ "countries": {
+  "CN": {
+   "name": "China",
+   "count": 44
+  },
+  "US": {
+   "name": "United States",
+   "count": 31
+  },
+  "IN": {
+   "name": "India",
+   "count": 11
+  },
+  "AU": {
+   "name": "Australia",
+   "count": 10
+  },
+  "SG": {
+   "name": "Singapore",
+   "count": 10
+  },
+  "GB": {
+   "name": "United Kingdom",
+   "count": 9
+  },
+  "DE": {
+   "name": "Germany",
+   "count": 7
+  },
+  "HK": {
+   "name": "Hong Kong",
+   "count": 6
+  },
+  "CA": {
+   "name": "Canada",
+   "count": 5
+  },
+  "IT": {
+   "name": "Italy",
+   "count": 5
+  },
+  "ES": {
+   "name": "Spain",
+   "count": 5
+  },
+  "BD": {
+   "name": "Bangladesh",
+   "count": 3
+  },
+  "CZ": {
+   "name": "Czechia",
+   "count": 3
+  },
+  "ID": {
+   "name": "Indonesia",
+   "count": 3
+  },
+  "IQ": {
+   "name": "Iraq",
+   "count": 3
+  },
+  "MY": {
+   "name": "Malaysia",
+   "count": 3
+  },
+  "MA": {
+   "name": "Morocco",
+   "count": 3
+  },
+  "NL": {
+   "name": "Netherlands",
+   "count": 3
+  },
+  "NO": {
+   "name": "Norway",
+   "count": 3
+  },
+  "TR": {
+   "name": "Turkey",
+   "count": 3
+  },
+  "AT": {
+   "name": "Austria",
+   "count": 2
+  },
+  "BE": {
+   "name": "Belgium",
+   "count": 2
+  },
+  "BR": {
+   "name": "Brazil",
+   "count": 2
+  },
+  "FI": {
+   "name": "Finland",
+   "count": 2
+  },
+  "FR": {
+   "name": "France",
+   "count": 2
+  },
+  "IR": {
+   "name": "Iran",
+   "count": 2
+  },
+  "JP": {
+   "name": "Japan",
+   "count": 2
+  },
+  "JO": {
+   "name": "Jordan",
+   "count": 2
+  },
+  "KZ": {
+   "name": "Kazakhstan",
+   "count": 2
+  },
+  "LV": {
+   "name": "Latvia",
+   "count": 2
+  },
+  "OM": {
+   "name": "Oman",
+   "count": 2
+  },
+  "RU": {
+   "name": "Russia",
+   "count": 2
+  },
+  "SO": {
+   "name": "Somalia",
+   "count": 2
+  },
+  "KR": {
+   "name": "South Korea",
+   "count": 2
+  },
+  "CH": {
+   "name": "Switzerland",
+   "count": 2
+  },
+  "BG": {
+   "name": "Bulgaria",
+   "count": 1
+  },
+  "CL": {
+   "name": "Chile",
+   "count": 1
+  },
+  "CO": {
+   "name": "Colombia",
+   "count": 1
+  },
+  "HR": {
+   "name": "Croatia",
+   "count": 1
+  },
+  "CU": {
+   "name": "Cuba",
+   "count": 1
+  },
+  "DO": {
+   "name": "Dominican Republic",
+   "count": 1
+  },
+  "EC": {
+   "name": "Ecuador",
+   "count": 1
+  },
+  "EG": {
+   "name": "Egypt",
+   "count": 1
+  },
+  "ET": {
+   "name": "Ethiopia",
+   "count": 1
+  },
+  "GR": {
+   "name": "Greece",
+   "count": 1
+  },
+  "HU": {
+   "name": "Hungary",
+   "count": 1
+  },
+  "KE": {
+   "name": "Kenya",
+   "count": 1
+  },
+  "MO": {
+   "name": "Macau",
+   "count": 1
+  },
+  "PL": {
+   "name": "Poland",
+   "count": 1
+  },
+  "QA": {
+   "name": "Qatar",
+   "count": 1
+  },
+  "SA": {
+   "name": "Saudi Arabia",
+   "count": 1
+  },
+  "RS": {
+   "name": "Serbia",
+   "count": 1
+  },
+  "UG": {
+   "name": "Uganda",
+   "count": 1
+  },
+  "AE": {
+   "name": "United Arab Emirates",
+   "count": 1
+  },
+  "VN": {
+   "name": "Vietnam",
+   "count": 1
+  }
+ }
+}

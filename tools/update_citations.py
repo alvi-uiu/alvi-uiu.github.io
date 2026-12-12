@@ -196,7 +196,7 @@ def main():
         for code in row:
             if code:
                 cells[code] += 1
-    known_micro = {'SG', 'HK', 'MO'}
+    known_micro = {'SG', 'HK', 'MO', 'QA'}
 
     old_by = {r[0]: r[2] for r in old}
     new_by = {r[0]: r[2] for r in new_rows}
